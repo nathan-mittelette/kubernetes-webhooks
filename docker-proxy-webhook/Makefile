@@ -3,9 +3,9 @@
 # Variables
 BINARY_NAME = docker-proxy-webhook
 IMG ?= ghcr.io/nathan-mittelette/kubernetes-webhooks/docker-proxy-webhook:latest
-GO_VERSION = 1.26.4
+GO_VERSION = 1.27.5
 COVERAGE_FILE = coverage.out
-ENVTEST_K8S_VERSION = 1.33.0
+ENVTEST_K8S_VERSION = 1.38.0
 LOCALBIN ?= $(shell pwd)/bin
 ENVTEST ?= $(LOCALBIN)/setup-envtest
 
